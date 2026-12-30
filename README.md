@@ -15,3 +15,7 @@ La clase `Conexion` centraliza los parámetros de conexión con la base de datos
 ## Inserción de videojuegos
 
 El paso 2.1 reutiliza una sentencia preparada para insertar los cinco registros del catálogo. El paso 2.2 añade un sexto videojuego y recupera su identificador generado mediante JDBC.
+
+## Consultas del catálogo
+
+Los pasos 3.1, 3.2 y 3.3 permiten listar el catálogo, consultar por plataforma mediante parámetros y obtener un resumen agrupado de cantidades y precios medios. El método `Videojuego.desdeFila` centraliza la conversión de las filas de JDBC al modelo Java.
