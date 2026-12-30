@@ -1,1 +1,13 @@
 # jdbc-fonseca
+
+Práctica de Acceso a Datos de 2.º DAM para la gestión de un catálogo de videojuegos mediante JDBC y H2.
+
+## Entorno
+
+- Java 21.
+- Proyecto Maven.
+- H2 2.5.252 en modo embebido.
+
+## Conexión y esquema
+
+La clase `Conexion` centraliza los parámetros de conexión con la base de datos. El paso 1.1 consulta los metadatos de JDBC y el paso 1.2 crea la tabla `videojuego`, con identificador generado por el gestor y una restricción que impide almacenar precios negativos.
