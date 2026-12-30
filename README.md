@@ -11,3 +11,7 @@ Práctica de Acceso a Datos de 2.º DAM para la gestión de un catálogo de vide
 ## Conexión y esquema
 
 La clase `Conexion` centraliza los parámetros de conexión con la base de datos. El paso 1.1 consulta los metadatos de JDBC y el paso 1.2 crea la tabla `videojuego`, con identificador generado por el gestor y una restricción que impide almacenar precios negativos.
+
+## Inserción de videojuegos
+
+El paso 2.1 reutiliza una sentencia preparada para insertar los cinco registros del catálogo. El paso 2.2 añade un sexto videojuego y recupera su identificador generado mediante JDBC.
