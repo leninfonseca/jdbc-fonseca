@@ -19,3 +19,7 @@ El paso 2.1 reutiliza una sentencia preparada para insertar los cinco registros 
 ## Consultas del catálogo
 
 Los pasos 3.1, 3.2 y 3.3 permiten listar el catálogo, consultar por plataforma mediante parámetros y obtener un resumen agrupado de cantidades y precios medios. El método `Videojuego.desdeFila` centraliza la conversión de las filas de JDBC al modelo Java.
+
+## Modificación y borrado
+
+Los pasos 4.1 a 4.3 modifican un precio por identificador, aplican una rebaja del 10 % a los juegos de Switch y eliminan un registro. El número de filas afectadas permite distinguir si el videojuego existía.
