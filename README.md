@@ -23,3 +23,7 @@ Los pasos 3.1, 3.2 y 3.3 permiten listar el catálogo, consultar por plataforma 
 ## Modificación y borrado
 
 Los pasos 4.1 a 4.3 modifican un precio por identificador, aplican una rebaja del 10 % a los juegos de Switch y eliminan un registro. El número de filas afectadas permite distinguir si el videojuego existía.
+
+## Inyección SQL y transacciones
+
+El paso 5.1 compara una consulta construida por concatenación con una consulta parametrizada para demostrar la inyección SQL sobre el catálogo de prácticas. El paso 5.2 utiliza una transacción para insertar un conjunto de videojuegos de forma atómica, deshaciendo todas las inserciones si alguna incumple una restricción de la tabla.
